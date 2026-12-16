@@ -18,14 +18,17 @@ public class GameController : MonoBehaviour
         textEnemies.text = "Zombies to kill: " + enemiesLeft;
         UpdateUI();
     }
+
     private void UpdateUI()
     {
         textEnemies.text = "Zombies to kill: " + enemiesLeft;
     }
+
     void Update()
     {
         EnemiesLefttoKill();
     }
+
     public void EnemiesLefttoKill()
     {
         enemiesLeft = GameObject.FindGameObjectsWithTag("enemy").Length;

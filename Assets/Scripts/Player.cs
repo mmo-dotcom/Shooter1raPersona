@@ -6,7 +6,6 @@ public class Player : MonoBehaviour
 {
     public int playerHealth = 3;
     public int damage = 1;
-    private NavMeshAgent agent;
     public GameObject panelLose;
     void Start()
     {
@@ -17,6 +16,7 @@ public class Player : MonoBehaviour
     {
         
     }
+
     public void playerDamaged(int damaged)
     {
         playerHealth -= damage;
@@ -24,6 +24,7 @@ public class Player : MonoBehaviour
         if (playerHealth <= 0)
         {
             panelLose.gameObject.SetActive(true);
+            Time.timeScale = 0f;
         }
     }
 
