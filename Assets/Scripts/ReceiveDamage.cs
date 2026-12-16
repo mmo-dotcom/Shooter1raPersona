@@ -21,6 +21,7 @@ public class ReceiveDamage : MonoBehaviour
     public Transform target;
     public GameControllerItems gameControllerItems;
 
+
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
@@ -64,8 +65,8 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
-                    Destroy(gameObject);
                     gameControllerItems.zombiesKilled();
+                    Destroy(gameObject);
                 }
             }
 
@@ -77,8 +78,8 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
-                    Destroy(gameObject);
                     gameControllerItems.zombiesKilled();
+                    Destroy(gameObject);
                 }
             }
 
@@ -90,8 +91,8 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
-                    Destroy(gameObject);
                     gameControllerItems.zombiesKilled();
+                    Destroy(gameObject);
                 }
             }
         }

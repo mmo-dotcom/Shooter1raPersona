@@ -531,6 +531,7 @@ MonoBehaviour:
   atkPerSec: 2
   player: {fileID: 0}
   target: {fileID: 0}
+  gameControllerItems: {fileID: 0}
 --- !u!195 &4512395772442701172
 NavMeshAgent:
   m_ObjectHideFlags: 0

@@ -1,12 +1,14 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
-    public int playerHealth = 3;
+    public int playerHealth = 5;
     public int damage = 1;
     public GameObject panelLose;
+
     void Start()
     {
         panelLose.SetActive(false);

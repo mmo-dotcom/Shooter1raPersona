@@ -4,13 +4,13 @@ using UnityEngine;
 
 public class SpawnEnemies: MonoBehaviour
 {
-    [Header("Configuración de Oleadas")]
+
     public Transform[] spawnPoints;        // Puntos de spawn en el mapa
-    [Header("Prefabs de Enemigos")]
+
     public GameObject normalEnemyPrefab;   // Enemigo normal (60% de probabilidad)
     public GameObject tankEnemyPrefab;      // Enemigo grande (20% de probabilidad)
     public GameObject fastEnemyPrefab;    // Enemigo tóxico (20% de probabilidad)
-    [Header("Estado de la Ronda")]
+
     public int currentRound = 0;           // Ronda actual
     public int totalRounds = 5;               // Total de rondas
 

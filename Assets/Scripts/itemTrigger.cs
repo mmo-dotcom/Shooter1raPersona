@@ -18,9 +18,8 @@ public class itemTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Destroy(gameObject);
-
             gamecontroller.CollectItem();
+            Destroy(gameObject);
         }
     }
 }
