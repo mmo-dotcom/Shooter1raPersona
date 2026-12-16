@@ -405,7 +405,6 @@ GameObject:
   - component: {fileID: 2774108117117580456}
   - component: {fileID: 8188556863508545482}
   - component: {fileID: 4512395772442701172}
-  - component: {fileID: 1251898947819719867}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: enemy
@@ -523,11 +522,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReceiveDamage
   enemyHealth: 100
+  Tank: 0
+  Fast: 0
+  Normal: 1
   enemyHealthText: {fileID: 3066882485969950758}
   healthBar: {fileID: 2390944595791700043}
   health: 3
   atkPerSec: 1
   player: {fileID: 0}
+  target: {fileID: 0}
+  gameControllerItems: {fileID: 0}
 --- !u!195 &4512395772442701172
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -550,19 +554,6 @@ NavMeshAgent:
   m_BaseOffset: 1
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
---- !u!114 &1251898947819719867
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9010408356824208145}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e0de6841aaa2c8a43a1d2e142169b156, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  target: {fileID: 0}
 --- !u!1001 &7118644670933607028
 PrefabInstance:
   m_ObjectHideFlags: 0

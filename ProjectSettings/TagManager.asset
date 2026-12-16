@@ -7,6 +7,8 @@ TagManager:
   - CinemachineTarget
   - bullet
   - enemy
+  - item
+  - GameControllerTag
   layers:
   - Default
   - TransparentFX
