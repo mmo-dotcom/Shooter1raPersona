@@ -1,8 +1,11 @@
-using UnityEngine;
-using UnityEngine.UI;
+using StarterAssets;
+using System;
+using System.Collections;
 using TMPro;
 using UnityEditor;
-using System;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class GameControllerItems : MonoBehaviour
 {
@@ -15,6 +18,8 @@ public class GameControllerItems : MonoBehaviour
     public GameObject Panel;
     public int kills;
     public TMP_Text Record;
+    public StarterAssetsInputs starterAssetsInputs;
+
 
     void Start()
     {
@@ -22,6 +27,9 @@ public class GameControllerItems : MonoBehaviour
         kills = PlayerPrefs.GetInt("Record", 0);
         Panel.SetActive(false);
         UpdateUI();
+        Time.timeScale = 1f;
+        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
     }
 
     public void zombiesKilled()
@@ -64,5 +72,9 @@ public class GameControllerItems : MonoBehaviour
             PlayerPrefs.SetInt("Record", kills);
         }
         PlayerPrefs.Save();
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        starterAssetsInputs.cursorInputForLook = true;
+
     }
 }
