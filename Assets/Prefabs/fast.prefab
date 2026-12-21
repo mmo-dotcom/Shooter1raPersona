@@ -529,9 +529,9 @@ MonoBehaviour:
   healthBar: {fileID: 2390944595791700043}
   health: 3
   atkPerSec: 0.5
-  player: {fileID: 0}
-  target: {fileID: 0}
-  gameControllerItems: {fileID: 0}
+  player: {fileID: 98944660175540411, guid: 6db7beeb67c5732408bf745b618f9c91, type: 3}
+  target: {fileID: 98944660175540411, guid: 6db7beeb67c5732408bf745b618f9c91, type: 3}
+  gameControllerItems: {fileID: 783710377268073318, guid: 510d80824549fa3489e36a91a91e469b, type: 3}
 --- !u!195 &4512395772442701172
 NavMeshAgent:
   m_ObjectHideFlags: 0

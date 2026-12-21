@@ -61,7 +61,7 @@ public class GameControllerItems : MonoBehaviour
         if (enemiesKilled >= kills)
         {
             kills = enemiesKilled;
-            PlayerPrefs.GetInt("Record", kills);
+            PlayerPrefs.SetInt("Record", kills);
         }
         PlayerPrefs.Save();
     }

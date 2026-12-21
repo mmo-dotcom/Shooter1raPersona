@@ -2,6 +2,8 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
+
 
 public class ReceiveDamage : MonoBehaviour
 {
@@ -20,6 +22,8 @@ public class ReceiveDamage : MonoBehaviour
     public Transform player;
     public Transform target;
     public GameControllerItems gameControllerItems;
+    public SpawnEnemies waveManager;
+
 
 
     void Start()
@@ -47,10 +51,12 @@ public class ReceiveDamage : MonoBehaviour
                 if (Player != null)
                 {
                     Player.playerDamaged(1);
+                   
                 }
             }
         }
     }
+
 
     private void OnCollisionEnter(Collision collision)
     {
@@ -65,6 +71,10 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
+                    if (waveManager != null)
+                    {
+                        waveManager.EnemyDied();
+                    }
                     gameControllerItems.zombiesKilled();
                     Destroy(gameObject);
                 }
@@ -78,6 +88,10 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
+                    if (waveManager != null)
+                    {
+                        waveManager.EnemyDied();
+                    }
                     gameControllerItems.zombiesKilled();
                     Destroy(gameObject);
                 }
@@ -91,6 +105,10 @@ public class ReceiveDamage : MonoBehaviour
 
                 if (enemyHealth <= 0)
                 {
+                    if (waveManager != null)
+                    {
+                        waveManager.EnemyDied();
+                    }
                     gameControllerItems.zombiesKilled();
                     Destroy(gameObject);
                 }

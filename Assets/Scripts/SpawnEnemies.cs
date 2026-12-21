@@ -94,6 +94,13 @@ public class SpawnEnemies: MonoBehaviour
         }
 
         GameObject newEnemy = Instantiate(prefabToSpawn, spawnPoint.position, spawnPoint.rotation);
+        newEnemy.GetComponent<ReceiveDamage>().waveManager = this;
+
+    }
+
+    public void EnemyDied()
+    {
+        enemiesLeft--;
     }
 
 }
